@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-electron/
+release/
+out/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+# Uncompressed raw demo video (>180MB exceeds GitHub 100MB limit)
+docs/media/orbitdeck-demo.mp4

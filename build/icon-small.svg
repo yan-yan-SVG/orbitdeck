@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bgS" x1="118" y1="64" x2="912" y2="958" gradientUnits="userSpaceOnUse"><stop stop-color="#0A1C36"/><stop offset=".45" stop-color="#081226"/><stop offset="1" stop-color="#140B29"/></linearGradient>
+    <radialGradient id="glowS" cx="0" cy="0" r="1" gradientTransform="translate(804 150) rotate(130) scale(660)"><stop stop-color="#3266FF" stop-opacity=".34"/><stop offset="1" stop-color="#3266FF" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ringS" x1="180" y1="730" x2="864" y2="282" gradientUnits="userSpaceOnUse"><stop stop-color="#00EAC6"/><stop offset=".3" stop-color="#28C7FF"/><stop offset=".63" stop-color="#5E7CFF"/><stop offset="1" stop-color="#DB5BFF"/></linearGradient>
+    <linearGradient id="ringDeepS" x1="208" y1="736" x2="850" y2="276" gradientUnits="userSpaceOnUse"><stop stop-color="#016F70"/><stop offset=".46" stop-color="#1E50AF"/><stop offset="1" stop-color="#5D1D80"/></linearGradient>
+    <radialGradient id="coreS" cx="0" cy="0" r="1" gradientTransform="translate(420 360) rotate(55) scale(365)"><stop stop-color="#2A4775"/><stop offset=".54" stop-color="#0D1C3B"/><stop offset="1" stop-color="#050A15"/></radialGradient>
+    <linearGradient id="promptS" x1="422" y1="424" x2="644" y2="596" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".4" stop-color="#8CFFE9"/><stop offset="1" stop-color="#74C8FF"/></linearGradient>
+    <radialGradient id="satS" cx="0" cy="0" r="1" gradientTransform="translate(730 300) rotate(46) scale(60)"><stop stop-color="#FFFDEB"/><stop offset=".5" stop-color="#FFD25B"/><stop offset="1" stop-color="#FF7C54"/></radialGradient>
+    <clipPath id="tileS"><rect width="1024" height="1024" rx="235"/></clipPath>
+  </defs>
+  <g clip-path="url(#tileS)">
+    <rect width="1024" height="1024" fill="url(#bgS)"/><rect width="1024" height="1024" fill="url(#glowS)"/>
+    <g transform="rotate(-12 512 512)">
+      <ellipse cx="512" cy="512" rx="292" ry="264" fill="none" stroke="url(#ringDeepS)" stroke-width="126"/>
+      <ellipse cx="512" cy="512" rx="292" ry="264" fill="none" stroke="url(#ringS)" stroke-width="106"/>
+      <circle cx="727" cy="305" r="34" fill="url(#satS)"/>
+      <circle cx="716" cy="294" r="9" fill="#fff" opacity=".92"/>
+    </g>
+    <circle cx="512" cy="512" r="210" fill="url(#coreS)"/>
+    <circle cx="512" cy="512" r="210" fill="none" stroke="#B6EAFF" stroke-opacity=".2" stroke-width="5"/>
+    <path d="M445 431L541 510L445 589" fill="none" stroke="url(#promptS)" stroke-width="53" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M579 589H649" fill="none" stroke="url(#promptS)" stroke-width="53" stroke-linecap="round"/>
+    <rect x="30" y="30" width="964" height="964" rx="208" fill="none" stroke="#BCE8FF" stroke-opacity=".13" stroke-width="5"/>
+  </g>
+</svg>

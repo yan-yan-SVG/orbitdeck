@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bgF" x1="118" y1="64" x2="912" y2="958" gradientUnits="userSpaceOnUse"><stop stop-color="#0A1C36"/><stop offset=".45" stop-color="#081226"/><stop offset="1" stop-color="#140B29"/></linearGradient>
+    <radialGradient id="glowF" cx="0" cy="0" r="1" gradientTransform="translate(804 150) rotate(130) scale(660)"><stop stop-color="#3266FF" stop-opacity=".38"/><stop offset="1" stop-color="#3266FF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="tealF" cx="0" cy="0" r="1" gradientTransform="translate(162 848) rotate(-43) scale(500)"><stop stop-color="#00E4CA" stop-opacity=".15"/><stop offset="1" stop-color="#00E4CA" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ringF" x1="180" y1="730" x2="864" y2="282" gradientUnits="userSpaceOnUse"><stop stop-color="#00EAC6"/><stop offset=".3" stop-color="#28C7FF"/><stop offset=".63" stop-color="#5E7CFF"/><stop offset="1" stop-color="#DB5BFF"/></linearGradient>
+    <linearGradient id="ringDeepF" x1="208" y1="736" x2="850" y2="276" gradientUnits="userSpaceOnUse"><stop stop-color="#016F70"/><stop offset=".46" stop-color="#1E50AF"/><stop offset="1" stop-color="#5D1D80"/></linearGradient>
+    <linearGradient id="shineF" x1="284" y1="312" x2="720" y2="224" gradientUnits="userSpaceOnUse"><stop stop-color="#F2FFFF" stop-opacity=".05"/><stop offset=".5" stop-color="#F2FFFF" stop-opacity=".62"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="coreF" cx="0" cy="0" r="1" gradientTransform="translate(424 366) rotate(55) scale(350)"><stop stop-color="#29446E"/><stop offset=".48" stop-color="#0E1D3D"/><stop offset=".82" stop-color="#070E1E"/><stop offset="1" stop-color="#040810"/></radialGradient>
+    <linearGradient id="promptF" x1="428" y1="432" x2="638" y2="592" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset=".42" stop-color="#89FFEA"/><stop offset="1" stop-color="#72C3FF"/></linearGradient>
+    <radialGradient id="satF" cx="0" cy="0" r="1" gradientTransform="translate(730 300) rotate(46) scale(54)"><stop stop-color="#FFFCE9"/><stop offset=".48" stop-color="#FFD25B"/><stop offset="1" stop-color="#FF7C54"/></radialGradient>
+    <filter id="shadowF" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#01050D" flood-opacity=".74"/></filter>
+    <filter id="glowF" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="tileF"><rect width="1024" height="1024" rx="235"/></clipPath>
+  </defs>
+  <g clip-path="url(#tileF)">
+    <rect width="1024" height="1024" fill="url(#bgF)"/><rect width="1024" height="1024" fill="url(#glowF)"/><rect width="1024" height="1024" fill="url(#tealF)"/>
+    <path d="M-40 840C224 650 362 884 608 742C812 624 912 500 1090 556" fill="none" stroke="#8DBFFF" stroke-opacity=".04" stroke-width="96"/>
+    <g transform="rotate(-12 512 512)">
+      <ellipse cx="512" cy="512" rx="298" ry="266" fill="none" stroke="url(#ringDeepF)" stroke-width="112"/>
+      <ellipse cx="512" cy="512" rx="298" ry="266" fill="none" stroke="url(#ringF)" stroke-width="92" filter="url(#glowF)"/>
+      <path d="M225 512C299 306 729 306 803 512" fill="none" stroke="url(#shineF)" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="727" cy="305" r="29" fill="url(#satF)"/>
+      <circle cx="717" cy="295" r="8" fill="#fff" opacity=".9"/>
+    </g>
+    <circle cx="512" cy="512" r="198" fill="url(#coreF)" filter="url(#shadowF)"/>
+    <circle cx="512" cy="512" r="198" fill="none" stroke="#B6EAFF" stroke-opacity=".17" stroke-width="4"/>
+    <path d="M420 356C347 391 299 458 292 535" fill="none" stroke="#D8FAFF" stroke-opacity=".16" stroke-width="15" stroke-linecap="round"/>
+    <path d="M454 445L540 510L454 575" fill="none" stroke="url(#promptF)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M573 575H635" fill="none" stroke="url(#promptF)" stroke-width="44" stroke-linecap="round"/>
+    <rect x="30" y="30" width="964" height="964" rx="208" fill="none" stroke="#BCE8FF" stroke-opacity=".13" stroke-width="5"/>
+    <rect x="1" y="1" width="1022" height="1022" rx="234" fill="none" stroke="#89EFE5" stroke-opacity=".14" stroke-width="2"/>
+  </g>
+</svg>

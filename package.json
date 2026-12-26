@@ -1,0 +1,78 @@
+{
+  "name": "orbitdeck",
+  "productName": "OrbitDeck",
+  "version": "1.5.3",
+  "description": "OrbitDeck — 开发者项目指挥中心",
+  "main": "electron/main.js",
+  "author": "yyq",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "cross-env DEV_SERVER=http://localhost:5273 electron .",
+    "electron:start": "electron .",
+    "dist": "npm run build && electron-builder --win --x64 && node scripts/verify-dist.js",
+    "pack:dir": "npm run build && electron-builder --dir",
+    "test:store": "node scripts/test-store-recovery.js",
+    "test:data": "node scripts/test-data-location.js",
+    "test": "npm run test:store && npm run test:data"
+  },
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.64.0",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "postcss": "^8.4.49",
+    "rcedit": "^5.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "@types/three": "0.170.0"
+  },
+  "build": {
+    "appId": "com.orbitdeck.desktop",
+    "productName": "OrbitDeck",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/tray-*.png",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "OrbitDeck"
+    }
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  }
+}
